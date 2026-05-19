@@ -1,7 +1,9 @@
+.agents/
+.vscode/
+tempCodeRunnerFile.exe
 venv/
+.venv/
+bin/
 env/
-.env
 __pycache__/
 *.pyc
-*.pyo
-.idea/
